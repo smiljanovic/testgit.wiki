@@ -1,0 +1,1 @@
+Pri 7. nalogi pri predmetu KIDS smo v orodju BalsamiqCloud načrtovali spletno stran. Namen naloge je bil, načrtovati izgled spletne strani. Naredili smo podstran za vsako funkcijo, ki bi jo vsebovala spletna trgovina, kot naprimer košaricoin iskanje izdelkov. Orodje ni zelo zahtevno in je dokaj preprosto se naučiti.  
